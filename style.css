@@ -1,0 +1,151 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background:#111;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* phone canvas */
+.phone{
+  width:390px;        
+  min-height:844px;
+  background:#fff;
+  border-radius:32px;
+  overflow:hidden;
+  border:1px solid #0b0b0b;
+}
+
+/* header */
+.header{
+  height:82px;
+  background:#0B2A63;      
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 16px;
+}
+.brand{ font-weight:800; font-size:40px; letter-spacing:0.3px; }
+.login{ font-size:20px; font-weight:300; }
+
+/* red strip */
+.course-banner{
+  background:#990000;         
+  color:#fff;
+  padding:14px 16px;
+  font-size:28px;
+  font-weight:400;            
+}
+
+/* content area */
+.content{ padding:16px; }
+
+/* title + shield */
+.course-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  margin-top:6px;
+}
+.course-title .code{
+  font-size:34px;
+  font-weight:400;  
+  color:#111;
+  line-height:1.05;
+}
+.course-title .name{
+  margin-top:6px;
+  font-size:30px;
+  font-weight:400;
+  color:#111;
+}
+.penn-shield{
+  width:72px;       
+  height:72px;
+  object-fit:contain;
+  margin-top:4px;
+}
+
+/* details list*/
+.details{
+  margin-top:10px;
+  padding-bottom:0;
+  border-bottom:0;           
+  color:#222;
+  font-size:16px;
+  line-height:20px;
+}
+.details div{ margin:1px 0; }
+
+/* light-blue section headers*/
+.section-title{
+  margin-top:14px;
+  background:#D8E3F9;
+  color:#0B2A63;
+  font-weight:800;
+  font-size:22px;
+  padding:10px 16px;
+  border-radius:0;
+  margin-left:-16px;   
+  margin-right:-16px;
+}
+
+/* description box with expand icon (no divider) */
+.desc-box{
+  position:relative;
+  padding:12px 16px 28px 16px; 
+  border-bottom:0;            
+}
+.desc-box p{
+  color:#222;
+  font-size:16px;
+  line-height:20px;           
+}
+.expand-icon{
+  position:absolute;
+  right:12px;
+  bottom:8px;
+  width:20px;
+  height:20px;
+}
+
+/* attributes */
+.attributes-intro{
+  margin:10px 0 6px 4px;
+  color:#222;
+  font-size:16px;
+}
+.attribute{
+  display:flex;
+  align-items:center;
+  gap:8px;          
+  margin:6px 0;
+  padding-left:6px;
+}
+.icon{ width:16px; height:16px; }
+.attribute span{
+  font-size:16px;   
+  color:#1b1b1b;
+  line-height:20px;
+}
+.spacer{ height:6px; }
+
+/* button */
+.add-cart{
+  display:block;
+  width:88%;
+  margin:18px auto 24px auto;
+  padding:18px 16px;
+  background:#0B2A63;
+  color:#fff;
+  border:none;
+  border-radius:26px;
+  font-size:22px;
+  font-weight:900;
+  letter-spacing:1.1px;
+  cursor:pointer;
+}
